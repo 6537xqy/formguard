@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FormGuard · 表单保险</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="../icons/icon48.png" alt="" width="22" height="22" />
+      <span class="brand-name">FormGuard <em>表单保险</em></span>
+    </div>
+    <label class="switch" title="自动保存开关">
+      <input type="checkbox" id="toggle" />
+      <span class="switch-track"></span>
+      <span class="switch-text" id="toggle-text">自动保存</span>
+    </label>
+  </header>
+
+  <main>
+    <section class="block">
+      <h2 class="block-title">这一页的草稿</h2>
+      <div id="current" class="card card--empty">正在读取…</div>
+    </section>
+
+    <section class="block">
+      <h2 class="block-title">其他页面的草稿 <span id="others-count" class="count"></span></h2>
+      <div id="others" class="list"></div>
+    </section>
+
+    <footer class="foot">
+      <button id="clear-all" class="link-btn">清空全部草稿</button>
+      <span class="foot-note">数据只在本机 · 不联网</span>
+    </footer>
+  </main>
+
+  <script src="core/draft.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
