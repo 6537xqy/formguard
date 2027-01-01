@@ -1,0 +1,13 @@
+{
+  "name": "formguard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FormGuard · 表单保险 — 输入内容自动备份，刷新崩溃都能找回",
+  "scripts": {
+    "test": "node --test tests/run-tests.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  },
+  "license": "MIT"
+}
