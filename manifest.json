@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "FormGuard · 表单保险 — 输入内容自动备份，刷新崩溃都能找回",
+  "short_name": "FormGuard",
+  "version": "1.0.0",
+  "description": "在输入框、文本域、富文本编辑器里打字时自动存草稿；页面刷新、标签页崩溃、误关闭后一键恢复。数据只存在你的浏览器里。",
+  "minimum_chrome_version": "102",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "FormGuard · 表单保险",
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/core/draft.js", "src/content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
